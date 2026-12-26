@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+sentencepiece
+onnx
+onnxruntime
+huggingface_hub
+pandas
+numpy
+matplotlib
+seaborn
