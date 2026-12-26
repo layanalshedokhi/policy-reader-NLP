@@ -40,7 +40,7 @@ The full step-by-step process is in [`PolicyReader_Training.ipynb`](PolicyReader
 
 ## Data
 
-[UNFAIR-ToS](https://huggingface.co/datasets/coastalcph/lex_glue) contains sentences from 50 Terms of Service of online platforms, labeled by legal experts with 8 types of potentially unfair clauses under EU consumer law. A sentence can have several labels, so this is a **multi-label classification** task. Most sentences are fair, so each unfair type has only a few hundred examples or fewer.
+[UNFAIR-ToS](https://huggingface.co/datasets/coastalcph/lex_glue) contains sentences from 50 Terms of Service of online platforms, labeled by legal experts with 8 types of potentially unfair clauses under EU consumer law. A sentence can have several labels, so this is a **multi-label classification** task. Most sentences are fair, so each unfair type has fewer than 200 training examples.
 
 | Clause type | Meaning for the user |
 |---|---|
@@ -145,7 +145,8 @@ The overall level uses weighted risk points per 1,000 words (high = 3, medium = 
 
 - **Training:** Python, PyTorch, Hugging Face Transformers and Datasets, scikit-learn, Google Colab (T4 GPU)
 - **Export:** ONNX, ONNX Runtime dynamic quantization
-- **App:** HTML, CSS and JavaScript, [Transformers.js](https://huggingface.co/docs/transformers.js) for in-browser inference, hosted on GitHub Pages
+- **App:** HTML, CSS and JavaScript, [Transformers.js] (https://huggingface.co/docs/transformers.js) for in-browser inference, hosted on GitHub Pages
+- **Model:** [LayanSh1/policy-reader-roberta](https://huggingface.co/LayanSh1/policy-reader-roberta) on Hugging Face
 
 ## Repository structure
 
