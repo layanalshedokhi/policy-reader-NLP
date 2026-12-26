@@ -145,7 +145,7 @@ The overall level uses weighted risk points per 1,000 words (high = 3, medium = 
 
 - **Training:** Python, PyTorch, Hugging Face Transformers and Datasets, scikit-learn, Google Colab (T4 GPU)
 - **Export:** ONNX, ONNX Runtime dynamic quantization
-- **App:** HTML, CSS and JavaScript, [Transformers.js] (https://huggingface.co/docs/transformers.js) for in-browser inference, hosted on GitHub Pages
+- **App:** HTML, CSS and JavaScript, [Transformers.js](https://huggingface.co/docs/transformers.js) for in-browser inference, hosted on GitHub Pages
 - **Model:** [LayanSh1/policy-reader-roberta](https://huggingface.co/LayanSh1/policy-reader-roberta) on Hugging Face
 
 ## Repository structure
